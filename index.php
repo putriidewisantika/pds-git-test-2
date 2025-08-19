@@ -8,5 +8,9 @@
 <body>
     <h1>Hello World!</h1>
     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Doloribus eligendi amet atque ipsam quis maxime dignissimos, qui saepe odit eius numquam nihil illum fuga mollitia distinctio vero, ad quia tempore?</p>
+    <ul>
+        <li>satu</li>
+        <li>dua</li>
+    </ul>
 </body>
 </html>
